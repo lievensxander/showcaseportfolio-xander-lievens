@@ -1,0 +1,13 @@
+WEBSITE VAN XANDER LIEVENS
+
+Openen: dubbelklik op index.html (de map img moet naast dit bestand blijven staan).
+
+Teksten en foto's aanpassen: open inhoud.js met Kladblok. Bovenaan dat bestand staat uitgelegd
+hoe je een tekst wijzigt, een foto toevoegt of verwijdert en de volgorde verandert.
+- Foto's staan in de map img. Voeg een foto toe door ze in de juiste map te zetten
+  en de bestandsnaam bij "fotos" in inhoud.js te zetten.
+- Je eigen foto voor de eerste pagina: sla ze op als img/ik.jpg (ze verschijnt dan vanzelf).
+- Wijzig geen bestanden behalve inhoud.js en de foto's.
+
+Online zetten: upload de hele map (index.html, inhoud.js, app.js en de map img)
+naar een gratis hostingdienst zoals GitHub Pages, Netlify of Cloudflare Pages.

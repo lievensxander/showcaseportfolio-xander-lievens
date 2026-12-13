@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Showcaseportfolio Xander Lievens</title>
+<style>
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap">
+<style>
+
+/* Eigen stijl: een warm, professioneel vastgoedportfolio met bosgroen en koper. */
+:root{
+  --bg:#f4f3ee; --panel:#fffefa; --ink:#19332f; --muted:#60716c; --line:#d5ddd7; --pine:#1d5147; --pine-deep:#173e37; --copper:#b56e43; --copper-light:#f0dfd1; --brick:#b56e43; --brick-ink:#fffefa;
+  --f-display:'DM Serif Display',Georgia,'Times New Roman',serif;
+  --f-body:'DM Sans',Arial,sans-serif;
+  --f-mono:'DM Mono',ui-monospace,Consolas,monospace;
+  --maxw:1240px; --hdr:72px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111c19;--panel:#192722;--ink:#edf2eb;--muted:#aab8ae;--line:#35463e;--pine:#9ec3ae;--pine-deep:#12221d;--copper:#e0a57b;--copper-light:#38281f;--brick:#e0a57b;--brick-ink:#201710;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111c19;--panel:#192722;--ink:#edf2eb;--muted:#aab8ae;--line:#35463e;--pine:#9ec3ae;--pine-deep:#12221d;--copper:#e0a57b;--copper-light:#38281f;--brick:#e0a57b;--brick-ink:#201710;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.72;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px));padding-block:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--pine-deep);z-index:30}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* Donkergroene masthead met heldere, compacte paginanavigatie. */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--pine-deep);color:#f7f5ef;box-shadow:0 4px 18px rgba(18,36,31,.12)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:26px;min-height:var(--hdr)}
+.brand{font-family:var(--f-display);font-weight:400;font-size:25px;text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+nav{display:flex;gap:5px;overflow-x:auto;min-width:0;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{font-family:var(--f-body);font-size:12.5px;font-weight:650;letter-spacing:.055em;text-transform:uppercase;text-decoration:none;padding:10px 12px;border-radius:999px;color:rgba(255,255,255,.78);white-space:nowrap;transition:background .2s,color .2s}
+nav a:hover{background:rgba(255,255,255,.11);color:#fff}
+nav a[aria-current="page"]{background:#e8c49f;color:#253b34}
+
+/* Navigatie per pagina en hoofdinhoud. */
+.shell{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(28px,5vw,76px);padding-block:clamp(32px,5vw,58px) 0}
+aside.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hdr) + 22px);align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:0 10px 32px rgba(25,51,47,.045)}
+aside.toc .mono{color:var(--copper);display:block;margin:0 0 12px}
+aside.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+aside.toc a{display:block;padding:8px 0 8px 14px;margin-left:-1px;border-left:3px solid transparent;text-decoration:none;font-size:15px;line-height:1.35;color:var(--muted);transition:color .2s,border-color .2s}
+aside.toc a:hover{color:var(--pine)}
+aside.toc a.on{border-left-color:var(--copper);color:var(--pine);font-weight:700}
+main{min-width:0}
+
+/* Titels en tekst. */
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--pine);background:color-mix(in srgb,var(--pine) 9%,var(--panel));border:1px solid color-mix(in srgb,var(--pine) 16%,var(--line));border-radius:999px;padding:6px 12px;margin:0 0 18px;font-size:11.5px}
+h1.big{font-family:var(--f-display);font-weight:400;font-size:clamp(58px,8vw,106px);line-height:.98;letter-spacing:-.035em;margin:0;text-wrap:balance;color:var(--pine-deep)}
+h1.big em{font-style:italic;color:var(--copper)}
+.lead{max-width:35em;margin:22px 0 0;font-size:clamp(18px,2vw,21px);line-height:1.65;color:var(--muted)}
+.lead strong{color:var(--ink);font-weight:700}
+section.blk{padding-top:clamp(38px,6vw,68px);scroll-margin-top:calc(env(safe-area-inset-top,0px) + var(--hdr) + 14px)}
+h2.sec{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,4.6vw,54px);line-height:1.05;letter-spacing:-.025em;margin:0 0 10px;color:var(--pine-deep);text-wrap:balance}
+h3.sub{font-family:var(--f-body);font-weight:700;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--copper);margin:28px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+section.blk p{margin:0 0 1em;max-width:40em}
+.tag{color:var(--copper);margin:0 0 10px}
+dl.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:24px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+dl.facts div{min-width:0}
+dl.facts dt{color:var(--muted);margin:0;font-size:14px}
+dl.facts dd{margin:3px 0 0;font-size:17px;font-weight:650}
+.muted,.ph-note{color:var(--muted)}
+.ph-note{font-style:italic}
+
+/* Interesses en activiteiten krijgen zachte, afgeronde vlakken. */
+.theme-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:18px}
+.theme{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 8px 24px rgba(25,51,47,.035)}
+.theme b{display:block;font-family:var(--f-display);font-weight:400;font-size:22px;line-height:1.2;color:var(--pine);margin-bottom:7px}
+.theme p{margin:0;font-size:15.5px;color:var(--muted);line-height:1.6}
+.pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px;margin-top:18px}
+.card{display:flex;flex-direction:column;gap:0;text-decoration:none;min-width:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 26px rgba(25,51,47,.045);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(25,51,47,.11)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--copper-light);border:0}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}
+.card:hover .ph img{transform:scale(1.035)}
+.card .ph.text{display:flex;flex-direction:column;justify-content:flex-end;padding:20px;background:var(--pine);color:#fff}
+.card .ph.text b{font-family:var(--f-display);font-weight:400;font-size:30px;line-height:1;color:#fff}
+.card .meta{color:var(--muted)}
+.card h3{font-family:var(--f-display);font-weight:400;font-size:23px;line-height:1.15;margin:0;padding:16px 18px 18px;color:var(--pine-deep)}
+.card:hover h3{color:var(--copper)}
+.card p{margin:0;padding:0 18px 18px;font-size:15.5px;line-height:1.55;color:var(--muted)}
+
+/* Activiteiten, fotogalerij en portret. */
+.act{padding-top:clamp(34px,5vw,58px);margin-top:clamp(34px,5vw,58px);border-top:1px solid var(--line);scroll-margin-top:calc(env(safe-area-inset-top,0px) + var(--hdr) + 14px)}
+.act:first-of-type{border-top:0;margin-top:0}
+.gallery{column-count:3;column-gap:14px;margin-top:26px}
+.gallery button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;border-radius:12px;overflow:hidden;background:var(--panel);cursor:zoom-in;break-inside:avoid;box-shadow:0 8px 22px rgba(25,51,47,.08)}
+.gallery img{display:block;width:100%;height:auto}
+.gallery button:hover img{opacity:.88}
+.slot{border:1px dashed var(--line);border-radius:14px;padding:22px;min-height:140px;display:flex;flex-direction:column;gap:8px;margin-top:28px;background:var(--panel)}
+.slot .mono{color:var(--copper)}
+.slot p{margin:0;color:var(--muted);font-style:italic}
+.hero-fig{margin:24px 0 0}
+.hero-fig img{display:block;width:auto;max-width:min(100%,600px);height:auto;max-height:min(65vh,500px);border-radius:16px;background:var(--panel);box-shadow:0 14px 36px rgba(25,51,47,.1)}
+.hero-fig figcaption{color:var(--muted);margin-top:10px}
+.act .body{margin-top:22px}
+.act .body p{margin:0 0 1.1em;max-width:40em}
+.act .gallery{margin-top:30px}
+.me-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:clamp(24px,4vw,48px);align-items:start}
+.me-fig{margin:0}
+.me-fig img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:0 14px 36px rgba(25,51,47,.12)}
+.me-slot{aspect-ratio:4/5;border:1px dashed var(--line);border-radius:18px;display:flex;align-items:flex-end;padding:16px;color:var(--muted);background:var(--panel)}
+footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding-block:24px 48px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Fotovenster. */
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;color:#fff}
+dialog::backdrop{background:rgba(10,25,21,.88)}
+dialog .lb{display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px}
+dialog img{max-width:min(92vw,1100px);max-height:78vh;display:block;border-radius:12px}
+dialog .cap{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-align:center;max-width:90vw}
+dialog .ctl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+dialog .ctl button{font-family:var(--f-body);font-size:13px;font-weight:700;background:#fff;color:#19332f;border:0;border-radius:999px;padding:10px 16px;cursor:pointer}
+
+/* Bewerken en contact. */
+.edit-tools{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.edit-btn{width:100%;font-family:var(--f-body);font-size:13px;font-weight:700;letter-spacing:.04em;background:var(--pine);color:#fff;border:0;border-radius:9px;padding:12px;cursor:pointer;transition:background .2s}
+.edit-btn:hover{background:var(--pine-deep)}
+.edit-btn[aria-pressed="true"]{background:var(--copper);color:#fff}
+.edit-note{margin:10px 0 0;background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:var(--f-body);font-size:13px;line-height:1.5}
+body.editing [data-k]{outline:1.5px dashed var(--muted);outline-offset:4px;cursor:text;min-width:3ch}
+body.editing [data-k]:hover{outline-color:var(--copper)}
+body.editing [data-k]:focus{outline:2px solid var(--copper);background:var(--panel)}
+body.editing [data-k]:empty::before{content:"(leeg: wordt op de website verborgen)";color:var(--muted);font-style:italic}
+.contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.contact-mail{font-family:var(--f-display);font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.2;overflow-wrap:anywhere;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--copper)}
+.contact-mail:hover{color:var(--copper)}
+.copy-btn{font-family:var(--f-body);font-size:13px;font-weight:700;background:var(--panel);color:var(--pine);border:1px solid var(--line);border-radius:999px;padding:9px 15px;cursor:pointer}
+.copy-btn:hover{border-color:var(--pine)}
+.contact-phone-row{margin:14px 0 0!important}
+.contact-phone{font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--copper)}
+.contact-phone:hover{color:var(--copper)}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px}
+.contact-link{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--copper)}
+.doc-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.doc-link{display:inline-block;border:1px solid var(--pine);border-radius:8px;padding:10px 15px;font-family:var(--f-body);font-size:13px;font-weight:700;letter-spacing:.02em;text-decoration:none;transition:transform .15s,background .2s,color .2s}
+.doc-link.primary{background:var(--pine);color:#fff}
+.doc-link:hover{transform:translateY(-1px);border-color:var(--copper);color:var(--copper)}
+.doc-link.primary:hover{background:var(--pine-deep);color:#fff;border-color:var(--pine-deep)}
+.doc-link.download-file,.doc-link.download-zip{background:#000;color:#fff;border-color:#000}
+.doc-link.download-file:hover,.doc-link.download-zip:hover{background:#292929;color:#fff;border-color:#292929}
+.doc-format{font-size:13px;color:var(--muted);margin:10px 0 0}
+#foot2 a{text-transform:none;letter-spacing:0;text-decoration:none;border-bottom:1px solid var(--line)}
+#foot2 a:hover{color:var(--copper);border-color:var(--copper)}
+footer.wrap{margin-top:clamp(48px,7vw,88px)}
+
+@media (max-width:900px){
+  :root{--hdr:68px}
+  .shell{grid-template-columns:180px minmax(0,1fr);gap:24px}
+  aside.toc{padding:16px 13px}
+  aside.toc a{font-size:14px;padding:7px 0 7px 12px}
+  .gallery{column-count:2}
+}
+@media (max-width:700px){
+  .me-grid{grid-template-columns:1fr}.me-fig{max-width:260px}
+  header.top .wrap{flex-direction:column;align-items:stretch;gap:4px;padding-block:12px}
+  nav{margin:0 -4px}
+}
+@media (max-width:560px){
+  body{font-size:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  :root{--hdr:92px}
+  .brand{font-size:23px}
+  nav a{font-size:11.5px;padding:9px 10px}
+  .shell{grid-template-columns:1fr;gap:18px;padding-top:22px}
+  aside.toc{position:static;padding:13px}
+  aside.toc ol{border-left:0;display:flex;flex-wrap:wrap;gap:7px}
+  aside.toc a{border:1px solid var(--line);border-radius:999px;padding:7px 11px;margin:0;font-size:13.5px}
+  aside.toc a.on{border-color:var(--copper);background:var(--copper-light);color:var(--pine-deep)}
+  h1.big{font-size:clamp(54px,15vw,80px)}
+  .theme-list{gap:12px}
+  .pages{grid-template-columns:1fr;gap:14px}
+  .gallery{column-count:1}
+  .doc-actions{gap:8px}
+  .doc-link{padding:10px 12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" id="brand" href="#over-mij"></a>
+  <nav id="nav" aria-label="Pagina's"></nav>
+</div></header>
+
+<div class="wrap shell">
+  <aside class="toc" aria-label="Inhoudstafel"><span class="mono">Op deze pagina</span><ol id="toc"></ol><div class="edit-tools"><button type="button" class="edit-btn" id="edit-toggle" aria-pressed="false">Bewerken</button><p class="edit-note" id="edit-note" hidden></p></div></aside>
+  <main id="app"></main>
+</div>
+
+<footer class="wrap mono"><span id="foot1"></span><span id="foot2"></span></footer>
+
+<dialog id="lb" aria-label="Foto vergroot"><div class="lb"><img id="lb-img" alt=""><div class="cap" id="lb-cap"></div><div class="ctl"><button type="button" id="lb-prev">Vorige</button><button type="button" id="lb-next">Volgende</button><button type="button" id="lb-close">Sluiten</button></div></div></dialog>
+<script src="inhoud.js" charset="utf-8"></script>
+<script src="app.js" charset="utf-8"></script>
+</body>
+</html>

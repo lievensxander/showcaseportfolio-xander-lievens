@@ -59,9 +59,9 @@ var INHOUD = {
       "id": "kijkstage",
       "label": "Kijkstage",
       "titel": "Kijkstage",
-      "intro": "Hier lees je binnenkort meer over mijn kijkstage in de vastgoedsector.",
-      "omslag": null,
-      "omslagTekst": "Binnenkort",
+      "intro": "Tijdens mijn tweedaagse kijkstage bij Nexus Beheer kreeg ik een brede inkijk in het werk van een syndicus.",
+      "omslag": "img/nexus/nexus-kantoor-1.jpg",
+      "omslagTekst": "Nexus Beheer",
       "items": [
         "kijkstage"
       ]
@@ -302,13 +302,27 @@ var INHOUD = {
     },
     {
       "id": "kijkstage",
-      "titel": "Mijn kijkstage",
-      "datum": "",
-      "omslag": null,
-      "fotos": [],
+      "titel": "Twee dagen meekijken bij Nexus Beheer",
+      "datum": "14 en 15 december 2026",
+      "omslag": "img/nexus/nexus-kantoor-1.jpg",
+      "fotos": [
+        "img/nexus/nexus-kantoor-1.jpg",
+        "img/nexus/nexus-kantoor-2.jpg",
+        "img/nexus/nexus-kantoor-3.jpg",
+        "img/nexus/nexus-logo.png"
+      ],
       "tekst": [
-        "Binnenkort vertel ik hier meer over mijn kijkstage, wat ik heb gedaan en wat ik ervan heb geleerd."
-      ]
+        "Op maandag 14 en dinsdag 15 december 2026 liep ik een tweedaagse kijkstage bij Nexus Beheer. Het kantoor werd twee jaar geleden opgericht door Gert Lommers, die al meer dan 25 jaar ervaring heeft als syndicus. Hij heeft ruime kennis van de juridische, financiële, administratieve en technische aspecten van het vak. Door met hem mee te kijken, kreeg ik een goed beeld van hoe breed het werk van een syndicus is.",
+        "Op de eerste dag ging ik mee naar een schadegeval en zag ik hoe twee vochtmetingen werden uitgevoerd. Daarna was er overleg met een bewoner over het gebruik van een garageplaats als opslagruimte. Ik hielp ook documenten bezorgen bij het postkantoor en verschillende residenties. In het kantoor kreeg ik een rondleiding en uitleg over de zelf ontwikkelde programma’s die Nexus gebruikt en voortdurend aanpast.",
+        "Op de tweede dag volgde ik een vergadering van de Raad van Mede-Eigendom. Ik woonde ook een gesprek bij waarin een nieuwe VME advies vroeg over het beheer en de keuze van een syndicus. Bij een ander schadegeval zag ik hoe de oorzaak en mogelijke aansprakelijkheid van waterschade worden onderzocht, zodat de juiste informatie aan de verzekeraar kan worden doorgegeven. Daarnaast ging ik mee naar een residentie voor een vochtmeting en het opnemen van watermeters. Ik kreeg ook uitleg over hoe Claude AI kan helpen bij het opstellen van bepaalde werkdocumenten en het vlotter uitvoeren van eenvoudige taken.",
+        "In twee dagen zag ik hoe juridische, financiële, administratieve en technische kennis samenkomen in het dagelijkse werk. Gert Lommers’ brede ervaring en kennis maakten veel indruk op mij. Deze kijkstage heeft me veel bijgeleerd en gaf me een duidelijk beeld van wat een goede syndicus inhoudt: zorgvuldig werken, problemen analyseren en helder communiceren. Die inzichten zullen me in mijn verdere loopbaan zeker helpen."
+      ],
+      "bijschriften": {
+        "img/nexus/nexus-kantoor-1.jpg": "De kantoorruimte van Nexus Beheer",
+        "img/nexus/nexus-kantoor-2.jpg": "Vergader- en werkruimte",
+        "img/nexus/nexus-kantoor-3.jpg": "Overzicht van de kantoorruimte",
+        "img/nexus/nexus-logo.png": "Logo van Nexus Beheer"
+      }
     }
   ],
   "contact": {

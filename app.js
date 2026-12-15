@@ -5,51 +5,13 @@ var IMG=(typeof IMGDATA!=='undefined')?IMGDATA:{};
 function src(p){return IMG[p]||p}
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 
-/* Lokale tekstaanpassingen blijven alleen in deze browser bewaard. */
-var EDIT_KEY='xander-lievens-site-edits-v1';
-var OV={};
-try{OV=JSON.parse(localStorage.getItem(EDIT_KEY)||'{}');if(!OV||typeof OV!=='object'||Array.isArray(OV))OV={}}catch(e){OV={}}
-var editing=false;
-function T(key,def){return Object.prototype.hasOwnProperty.call(OV,key)?OV[key]:def}
-function saveLocalEdits(){
-  app.querySelectorAll('[data-k]').forEach(function(el){var key=el.getAttribute('data-k');if(key)OV[key]=el.innerText.replace(/\r/g,'').trim()});
-  try{localStorage.setItem(EDIT_KEY,JSON.stringify(OV))}catch(e){}
-  var mail=app.querySelector('.contact-mail'),phone=app.querySelector('.contact-phone');
-  if(mail)mail.href='mailto:'+mail.innerText.trim();
-  if(phone)phone.href='tel:'+phone.innerText.replace(/[^+\d]/g,'');
-  setFooter();
-}
-function armEditing(){
-  app.querySelectorAll('[data-k]').forEach(function(el){
-    el.contentEditable=editing?'true':'false';
-    el.setAttribute('spellcheck','true');
-    if(editing){
-      el.addEventListener('input',saveLocalEdits);
-      el.addEventListener('click',function(e){e.preventDefault()});
-    }
-  });
-}
-function updateEditControls(){
-  var button=document.getElementById('edit-toggle'),note=document.getElementById('edit-note');
-  document.body.classList.toggle('editing',editing);
-  if(button){button.textContent=editing?'Klaar met bewerken':'Bewerken';button.setAttribute('aria-pressed',editing?'true':'false')}
-  if(note){note.hidden=!editing;note.textContent='Klik op omrande tekst om die aan te passen. Je wijzigingen worden alleen in deze browser bewaard. Vraag me om ze ook op de gedeelde link te publiceren.'}
-}
-function initEditControls(){
-  var button=document.getElementById('edit-toggle');if(!button)return;
-  button.addEventListener('click',function(){
-    if(editing)saveLocalEdits();
-    editing=!editing;
-    updateEditControls();
-    armEditing();
-  });
-  updateEditControls();
-}
-/* Een bewerkbaar tekstelement: tag, sleutel, standaardtekst, klasse, extra attributen */
+function T(key,def){return def;}
+
+/* Een statisch tekstelement: tag, sleutel, standaardtekst, klasse, extra attributen */
 function E(tag,key,def,cls,extra){
   var v=T(key,def);
-  if(v===''&&!editing)return '';
-  return '<'+tag+(cls?' class="'+cls+'"':'')+' data-k="'+key+'"'+(extra||'')+'>'+esc(v)+'</'+tag+'>';
+  if(v==='')return '';
+  return '<'+tag+(cls?' class="'+cls+'"':'')+(extra||'')+'>'+esc(v)+'</'+tag+'>';
 }
 
 var byId={};I.activiteiten.forEach(function(a){byId[a.id]=a});
@@ -197,14 +159,10 @@ function route(){
   setFooter();
   navEl.querySelectorAll('a').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-p')===h?'page':'false')});
   var cu=navEl.querySelector('[aria-current="page"]');if(cu&&cu.scrollIntoView)cu.scrollIntoView({inline:'center',block:'nearest'});
-  if(editing)armEditing();
   window.scrollTo(0,0);
   if(spyFn)spyFn();
 }
 window.addEventListener('hashchange',route);
-
-
-initEditControls();
 route();
 
 })();
